@@ -1,0 +1,39 @@
+*{
+    background-color: bisque;
+    font-family: cursive;
+   
+}
+#one{
+    text-align: center;
+    font-family: cursive;
+    font-size: 80px;
+    color: darkgoldenrod;
+    text-decoration: underline;
+}
+#two{
+    text-align: center;
+    color: palevioletred;
+    font-size: 20px;
+    text-decoration: dashed;
+}
+nav{
+    font-size: larger;
+}
+#three{
+    text-align: center;
+    font-family: cursive;
+    
+}
+table{
+    font-size: 20px;
+    text-align: center;
+    
+}
+
+#four{
+    font-size: 20px;
+}
+footer{
+    text-align: center;
+    color: palevioletred;
+}
